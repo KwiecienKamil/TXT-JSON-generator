@@ -1,0 +1,52 @@
+{
+    "skus": [
+        "SM-S948BZKGEUB"
+    ],
+    "defaultSku": "10% voordeel",
+    "highlight": "10% voordeel bij een minimale besteding van €300*",
+    "offers": [
+        {
+            "text": "€100 extra voordeel met de vouchercode: SCOORTING**",
+            "info": "*Actieperiode: 01-06-2026 t.e.m. 30-06-2026. Geldig op Galaxy Smartphones, Tablets, Books, Buds, Watches en Geheugen & Opslag. Actievoorwaarden van toepassing. Het voordeel wordt direct verrekend in je winkelwagen."
+        }
+    ]
+},
+{
+    "skus": [
+        "LS27FG602SUXEN"
+    ],
+    "defaultSku": "Tot 15% voordeel",
+    "highlight": "Tot 15% voordeel bij besteding vanaf €500*",
+    "offers": [
+        {
+            "text": "*Actieperiode: 01-06-2026 t.e.m. 30-06-2026. Geldig op TV's, Soundbars, Huishouden & Monitoren. Combineren mogelijk. Ontvang 10% voordeel bij besteding vanaf €500, 15% bij besteding vanaf €1000 & 20% bij besteding vanaf €2000. Algemene actievoorwaarden van toepassing. Het voordeel wordt direct verrekend in je winkelwagen.",
+            "info": ""
+        }
+    ]
+},
+{
+    "skus": [
+        "SM-L705FZA2EUB"
+    ],
+    "defaultSku": "10% voordeel",
+    "highlight": "10% voordeel bij een minimale besteding van €300*",
+    "offers": [
+        {
+            "text": "€200 extra voordeel met de vouchercode: SCOORTING**",
+            "info": "*Actieperiode: 01-06-2026 t.e.m. 30-06-2026. Geldig op Galaxy Smartphones, Tablets, Books, Buds, Watches en Geheugen & Opslag. Actievoorwaarden van toepassing. Het voordeel wordt direct verrekend in je winkelwagen."
+        }
+    ]
+},
+{
+    "skus": [
+        "SM-R640NZKAEUB"
+    ],
+    "defaultSku": "10% voordeel",
+    "highlight": "10% voordeel bij een minimale besteding van €300*",
+    "offers": [
+        {
+            "text": "€50 extra voordeel met de vouchercode: SCOORTING**",
+            "info": "*Actieperiode: 01-06-2026 t.e.m. 30-06-2026. Geldig op Galaxy Smartphones, Tablets, Books, Buds, Watches en Geheugen & Opslag. Actievoorwaarden van toepassing. Het voordeel wordt direct verrekend in je winkelwagen."
+        }
+    ]
+}
