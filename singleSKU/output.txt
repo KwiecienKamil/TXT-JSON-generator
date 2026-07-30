@@ -1,52 +1,247 @@
 {
     "skus": [
-        "SM-S948BZKGEUB"
+        "LS32D702EBUXEN"
     ],
-    "defaultSku": "10% voordeel",
-    "highlight": "10% voordeel bij een minimale besteding van €300*",
+    "defaultSku": "",
+    "highlight": "something",
     "offers": [
         {
-            "text": "€100 extra voordeel met de vouchercode: SCOORTING**",
-            "info": "*Actieperiode: 01-06-2026 t.e.m. 30-06-2026. Geldig op Galaxy Smartphones, Tablets, Books, Buds, Watches en Geheugen & Opslag. Actievoorwaarden van toepassing. Het voordeel wordt direct verrekend in je winkelwagen."
+            "text": "offerTextexample",
+            "info": "offerInfoexample"
         }
     ]
 },
 {
     "skus": [
-        "LS27FG602SUXEN"
+        "LS32D600UAUXEN"
     ],
-    "defaultSku": "Tot 15% voordeel",
-    "highlight": "Tot 15% voordeel bij besteding vanaf €500*",
+    "defaultSku": "",
+    "highlight": "",
     "offers": [
         {
-            "text": "*Actieperiode: 01-06-2026 t.e.m. 30-06-2026. Geldig op TV's, Soundbars, Huishouden & Monitoren. Combineren mogelijk. Ontvang 10% voordeel bij besteding vanaf €500, 15% bij besteding vanaf €1000 & 20% bij besteding vanaf €2000. Algemene actievoorwaarden van toepassing. Het voordeel wordt direct verrekend in je winkelwagen.",
+            "text": "",
+            "info": "offerInfoexample"
+        }
+    ]
+},
+{
+    "skus": [
+        "LS37D700EAUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "something",
+    "offers": [
+        {
+            "text": "offerTextexample",
+            "info": "offerInfoexample"
+        }
+    ]
+},
+{
+    "skus": [
+        "LS24F320GAUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "",
+    "offers": [
+        {
+            "text": "",
             "info": ""
         }
     ]
 },
 {
     "skus": [
-        "SM-L705FZA2EUB"
+        "LS27F322GAUXEN"
     ],
-    "defaultSku": "10% voordeel",
-    "highlight": "10% voordeel bij een minimale besteding van €300*",
+    "defaultSku": "",
+    "highlight": "",
     "offers": [
         {
-            "text": "€200 extra voordeel met de vouchercode: SCOORTING**",
-            "info": "*Actieperiode: 01-06-2026 t.e.m. 30-06-2026. Geldig op Galaxy Smartphones, Tablets, Books, Buds, Watches en Geheugen & Opslag. Actievoorwaarden van toepassing. Het voordeel wordt direct verrekend in je winkelwagen."
+            "text": "offerTextexample",
+            "info": ""
         }
     ]
 },
 {
     "skus": [
-        "SM-R640NZKAEUB"
+        "LS27D360GAUXEN"
     ],
-    "defaultSku": "10% voordeel",
-    "highlight": "10% voordeel bij een minimale besteding van €300*",
+    "defaultSku": "",
+    "highlight": "something",
     "offers": [
         {
-            "text": "€50 extra voordeel met de vouchercode: SCOORTING**",
-            "info": "*Actieperiode: 01-06-2026 t.e.m. 30-06-2026. Geldig op Galaxy Smartphones, Tablets, Books, Buds, Watches en Geheugen & Opslag. Actievoorwaarden van toepassing. Het voordeel wordt direct verrekend in je winkelwagen."
+            "text": "offerTextexample",
+            "info": "offerInfoexample"
+        }
+    ]
+},
+{
+    "skus": [
+        "LS27D406GAUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "",
+    "offers": [
+        {
+            "text": "",
+            "info": ""
+        }
+    ]
+},
+{
+    "skus": [
+        "LS24F430UAUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "something",
+    "offers": [
+        {
+            "text": "",
+            "info": ""
+        }
+    ]
+},
+{
+    "skus": [
+        "LS27F430UAUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "something",
+    "offers": [
+        {
+            "text": "",
+            "info": ""
+        }
+    ]
+},
+{
+    "skus": [
+        "LS27F320GAUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "",
+    "offers": [
+        {
+            "text": "offerTextexample",
+            "info": ""
+        }
+    ]
+},
+{
+    "skus": [
+        "LS37D800UAUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "something",
+    "offers": [
+        {
+            "text": "",
+            "info": ""
+        }
+    ]
+},
+{
+    "skus": [
+        "LS32FM703UUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "",
+    "offers": [
+        {
+            "text": "offerTextexample",
+            "info": ""
+        }
+    ]
+},
+{
+    "skus": [
+        "LS32D604UAUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "",
+    "offers": [
+        {
+            "text": "",
+            "info": ""
+        }
+    ]
+},
+{
+    "skus": [
+        "LS37D800EAUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "something",
+    "offers": [
+        {
+            "text": "",
+            "info": ""
+        }
+    ]
+},
+{
+    "skus": [
+        "LS27D604UAUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "",
+    "offers": [
+        {
+            "text": "",
+            "info": ""
+        }
+    ]
+},
+{
+    "skus": [
+        "LS32FM500EUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "",
+    "offers": [
+        {
+            "text": "offerTextexample",
+            "info": ""
+        }
+    ]
+},
+{
+    "skus": [
+        "LS32D701EAUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "something",
+    "offers": [
+        {
+            "text": "offerTextexample",
+            "info": ""
+        }
+    ]
+},
+{
+    "skus": [
+        "LS27D700EAUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "",
+    "offers": [
+        {
+            "text": "",
+            "info": "offerInfoexample"
+        }
+    ]
+},
+{
+    "skus": [
+        "LS37D702EAUXEN"
+    ],
+    "defaultSku": "",
+    "highlight": "something",
+    "offers": [
+        {
+            "text": "offerTextexample",
+            "info": "offerInfoexample"
         }
     ]
 }
