@@ -13,6 +13,7 @@ dist-ssr
 *.local
 .env
 singleSKU/**/*.txt
+family/**/*.txt
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
