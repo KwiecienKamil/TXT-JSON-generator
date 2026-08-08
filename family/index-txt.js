@@ -1,12 +1,14 @@
 const fs = require("fs");
+const {
+  trim,
+  buildEntries,
+  parseSimpleColumn,
+  parseOfferColumn,
+} = require("./family-utils");
 
-const content = fs.readFileSync("Book2_test.txt", "utf8");
+const content = fs.readFileSync("my_test.txt", "utf8");
 
-const trim = (value) => (value == null ? "" : String(value).trim());
-
-const parseSection = (text) => text.split(/\r?\n/).map((line) => trim(line));
-
-const sections = content.split(/\r?\n---\r?\n/).map(parseSection);
+const sections = content.split(/\r?\n---\r?\n/);
 
 if (sections.length !== 5) {
   throw new Error(
@@ -14,20 +16,41 @@ if (sections.length !== 5) {
   );
 }
 
-const [skuLines, defaultSkuLines, highlightLines, offerTextLines, offerInfoLines] =
-  sections;
+const [
+  skuSection,
+  defaultSkuSection,
+  highlightSection,
+  offerTextSection,
+  offerInfoSection,
+] = sections;
 
-const rowCount = Math.max(
+const skuLines = parseSimpleColumn(skuSection.split(/\r?\n/));
+const defaultSkuLines = parseSimpleColumn(defaultSkuSection.split(/\r?\n/));
+const highlightLines = parseSimpleColumn(highlightSection.split(/\r?\n/));
+const offerTextLines = parseOfferColumn(
+  offerTextSection.split(/\r?\n/),
   skuLines.length,
-  defaultSkuLines.length,
-  highlightLines.length,
-  offerTextLines.length,
-  offerInfoLines.length,
 );
+const offerInfoLines = parseOfferColumn(
+  offerInfoSection.split(/\r?\n/),
+  skuLines.length,
+);
+
+if (defaultSkuLines.length !== skuLines.length) {
+  throw new Error(
+    `defaultSku rows (${defaultSkuLines.length}) do not match sku rows (${skuLines.length})`,
+  );
+}
+
+if (highlightLines.length !== skuLines.length) {
+  throw new Error(
+    `highlight rows (${highlightLines.length}) do not match sku rows (${skuLines.length})`,
+  );
+}
 
 const rows = [];
 
-for (let i = 0; i < rowCount; i++) {
+for (let i = 0; i < skuLines.length; i++) {
   const row = {
     sku: skuLines[i] ?? "",
     defaultSku: defaultSkuLines[i] ?? "",
@@ -41,37 +64,7 @@ for (let i = 0; i < rowCount; i++) {
   }
 }
 
-const familyKey = (sku) =>
-  sku.length > 4 ? sku.slice(0, 2) + sku.slice(4) : sku;
-
-const groups = new Map();
-for (const row of rows) {
-  if (!row.sku) continue;
-
-  const key = familyKey(row.sku);
-  if (!groups.has(key)) groups.set(key, []);
-  groups.get(key).push(row);
-}
-
-const isDefaultSku = (row) => row.defaultSku.toLowerCase() === "x";
-
-const toEntry = (group) => {
-  const defaultRow = group.find(isDefaultSku) ?? group[0];
-
-  return {
-    skus: group.map((row) => row.sku).filter(Boolean),
-    defaultSku: isDefaultSku(defaultRow) ? defaultRow.sku : "",
-    highlight: defaultRow.highlight || "",
-    offers: [
-      {
-        text: defaultRow.offerText || "",
-        info: defaultRow.offerInfo || "",
-      },
-    ],
-  };
-};
-
-const entries = [...groups.values()].map(toEntry);
+const entries = buildEntries(rows);
 
 const output = entries
   .map((entry) => JSON.stringify(entry, null, 4))
